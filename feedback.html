@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Домбрович Каміла">
+  <title>Відгук · Моє рідне місто — Тернопіль</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@400;600;700&display=swap">
+  <!-- Зовнішня таблиця стилів: правила, спільні для всіх сторінок -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Внутрішня таблиця стилів: правила лише для цієї сторінки -->
+  <style>
+    form.feedback { display:grid; grid-template-columns:1fr 1fr; gap:16px 22px; }
+    form.feedback .full { grid-column:1 / -1; }
+    form.feedback label { display:block; font-weight:600; margin-bottom:6px; }
+    form.feedback input[type=text], form.feedback input[type=email], form.feedback select, form.feedback textarea {
+      width:100%; padding:10px 12px; border:1px solid #c9d3df; border-radius:8px; font:inherit; background:#fff; }
+    form.feedback textarea { min-height:120px; resize:vertical; }
+    .stars label, .checks label { display:inline-flex; gap:6px; font-weight:400; margin-right:14px; }
+    .error { color:#b3261e; font-size:.9em; min-height:1.2em; }
+    .thanks { display:none; background:#e8f5e9; border:1px solid #a5d6a7; padding:16px; border-radius:10px; }
+    @media (max-width: 700px) { form.feedback { grid-template-columns:1fr; } }
+  </style>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a id="top"></a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">Т</span><span><b>Тернопіль</b><small>моє рідне місто</small></span></a>
+    <div class="informer" id="clock" title="Поточний час у Тернополі">--:--:--</div>
+    <nav class="menu"><ul>
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="history.html">Історія</a></li>
+      <li><a href="sights.html">Пам’ятки</a></li>
+      <li><a href="culture.html">Культура і люди</a></li>
+      <li><a href="feedback.html" class="active">Відгук</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main class="wrap">
+<h1 class="page-title">Залиште відгук про сайт</h1>
+<nav class="toc" aria-label="Зміст сторінки"><b>На цій сторінці:</b>
+<ul>
+  <li><a href="#form">Форма відгуку</a></li>
+  <li><a href="#why">Навіщо ваш відгук</a></li>
+</ul></nav>
+<section class="card" id="form">
+<h2>Форма відгуку</h2>
+<form class="feedback" id="feedbackForm" name="feedback" action="#" method="post" novalidate>
+  <div><label for="name">Ваше ім’я *</label><input type="text" id="name" name="name" placeholder="Наприклад: Олена">
+    <div class="error" id="nameErr"></div></div>
+  <div><label for="email">E-mail *</label><input type="email" id="email" name="email" placeholder="name@example.com">
+    <div class="error" id="emailErr"></div></div>
+  <div><label for="from">Звідки ви?</label>
+    <select id="from" name="from"><option>Тернопіль</option><option>Тернопільська область</option>
+      <option>Інше місто України</option><option>З-за кордону</option></select></div>
+  <div class="stars"><label style="display:block;font-weight:600">Оцінка сайту</label>
+    <label><input type="radio" name="rate" value="5" checked> 5</label><label><input type="radio" name="rate" value="4"> 4</label>
+    <label><input type="radio" name="rate" value="3"> 3</label><label><input type="radio" name="rate" value="2"> 2</label>
+    <label><input type="radio" name="rate" value="1"> 1</label></div>
+  <div class="checks full"><label style="display:block;font-weight:600">Що вам сподобалося?</label>
+    <label><input type="checkbox" name="like" value="history"> Історія</label>
+    <label><input type="checkbox" name="like" value="sights"> Пам’ятки</label>
+    <label><input type="checkbox" name="like" value="gallery"> Фотогалерея</label>
+    <label><input type="checkbox" name="like" value="people"> Відомі люди</label></div>
+  <div class="full"><label for="msg">Ваш відгук *</label>
+    <textarea id="msg" name="msg" placeholder="Що б ви хотіли побачити в Тернополі?"></textarea>
+    <div class="error" id="msgErr"></div></div>
+  <div class="full"><button type="submit" class="btn">Надіслати</button> <button type="reset" class="btn ghost">Очистити</button></div>
+</form>
+<div class="thanks" id="thanks"></div>
+</section>
+<section class="card" id="why">
+<h2>Навіщо ваш відгук</h2>
+<ul class="fancy">
+  <li>щоб зробити сайт кориснішим для туристів;</li>
+  <li>щоб дізнатися, які місця Тернополя вам найцікавіші;</li>
+  <li>щоб додати нові фото та маршрути.</li>
+</ul>
+</section>
+<p class="back"><a href="#top">↑ На початок сторінки</a></p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><b>&copy; 2026 Домбрович Каміла</b> · студентка групи ЕМ-12, ХНУ ім. В. Н. Каразіна</p>
+    <p>Телефон: +380 (00) 000-00-00 · E-mail: <a href="mailto:dombrovych@gmail.com">dombrovych@gmail.com</a></p>
+    <p><a href="https://www.instagram.com/">Instagram</a> · <a href="https://www.facebook.com/">Facebook</a> · <a href="https://t.me/">Telegram</a> · <a href="https://www.ternopilcity.gov.ua/">Сайт міської ради</a></p>
+  </div>
+</footer>
+<button class="to-top" id="toTop" title="На початок">↑</button>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Домбрович Каміла">
+  <title>Головна · Моє рідне місто — Тернопіль</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@400;600;700&display=swap">
+  <!-- Зовнішня таблиця стилів: правила, спільні для всіх сторінок -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Внутрішня таблиця стилів: правила лише для цієї сторінки -->
+  <style>
+    .hero { display:grid; grid-template-columns: 1.1fr 1fr; gap:28px; align-items:center; }
+    .hero figure { margin:0; }
+    @media (max-width: 760px) { .hero { grid-template-columns:1fr; } }
+  </style>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a id="top"></a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">Т</span><span><b>Тернопіль</b><small>моє рідне місто</small></span></a>
+    <div class="informer" id="clock" title="Поточний час у Тернополі">--:--:--</div>
+    <nav class="menu"><ul>
+      <li><a href="index.html" class="active">Головна</a></li>
+      <li><a href="history.html">Історія</a></li>
+      <li><a href="sights.html">Пам’ятки</a></li>
+      <li><a href="culture.html">Культура і люди</a></li>
+      <li><a href="feedback.html">Відгук</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main class="wrap">
+<h1 class="page-title">Ласкаво просимо до Тернополя!</h1>
+<nav class="toc" aria-label="Зміст сторінки"><b>На цій сторінці:</b>
+<ul>
+  <li><a href="#about">Про моє місто</a></li>
+  <li><a href="#facts">Основні відомості</a></li>
+  <li><a href="#love">За що я люблю Тернопіль</a></li>
+  <li><a href="#pages">Що є на сайті</a></li>
+  <li><a href="#dyk">Чи знаєте ви?</a></li>
+</ul></nav>
+<section class="hero card" id="about">
+<div>
+<h2>Про моє місто</h2>
+<p class="lead"><b>Тернопіль </b>— місто на заході України, на берегах річки Серет і великого Тернопільського ставу. Тут я народилася й виросла, тут пройшли мої шкільні роки. Місто невелике, затишне і дуже зелене: старовинні храми сусідять із сучасними кварталами, а набережна ставу — улюблене місце прогулянок.</p>
+<p>На цьому сайті я розповім про історію Тернополя, його пам’ятки, відомих людей і про те, чому це місто для мене особливе.</p>
+<p class="age">Тернополю виповнюється <b id="cityAge">486</b> років!</p>
+</div>
+<figure class=""><img src="images/city.jpg" alt="Тернопіль — моє рідне місто"><figcaption>Тернопіль — моє рідне місто</figcaption></figure>
+</section>
+<section class="card" id="facts">
+<h2>Основні відомості</h2>
+<table class="data">
+  <caption>Тернопіль у цифрах</caption>
+  <thead><tr><th>Показник</th><th>Значення</th></tr></thead>
+  <tbody>
+  <tr><td>Рік заснування</td><td>1540</td></tr>
+  <tr><td>Засновник</td><td>гетьман Ян Амор Тарновський</td></tr>
+  <tr><td>Площа</td><td>86 км²</td></tr>
+  <tr><td>Населення</td><td>близько 225 тис. осіб (оцінка 2022 р.)</td></tr>
+  <tr><td>Річка</td><td>Серет</td></tr>
+  <tr><td>Статус</td><td>обласний центр Тернопільської області</td></tr>
+  </tbody>
+</table>
+</section>
+<section class="card" id="love">
+<h2>За що я люблю Тернопіль</h2>
+<ul class="fancy">
+  <li>Тернопільський став і набережна, де приємно гуляти ввечері</li>
+  <li>Затишний старий центр з бруківкою та кав’ярнями</li>
+  <li>Парки: «Топільче», Старий парк, парк імені Тараса Шевченка</li>
+  <li>Студентська атмосфера — у місті кілька університетів</li>
+  <li>Привітні люди та спокійний ритм життя</li>
+</ul>
+</section>
+<section class="card" id="pages">
+<h2>Що є на сайті</h2>
+<ol class="steps">
+  <li><a href="history.html">Історія</a> — від заснування у 1540 році до сьогодення</li>
+  <li><a href="sights.html">Пам’ятки</a> — замок, храми, став і парки</li>
+  <li><a href="culture.html">Культура і люди</a> — відомі тернополяни, університети, міста-побратими</li>
+  <li><a href="feedback.html">Відгук</a> — форма для ваших вражень про сайт</li>
+</ol>
+</section>
+<section class="card dyk" id="dyk">
+<h2>Чи знаєте ви?</h2>
+<p id="fact">Назва Тернопіль означає «місто Тарновського» — на честь засновника.</p>
+<button type="button" id="nextFact" class="btn">Інший факт</button>
+</section>
+<p class="back"><a href="#top">↑ На початок сторінки</a></p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><b>&copy; 2026 Домбрович Каміла</b> · студентка групи ЕМ-12, ХНУ ім. В. Н. Каразіна</p>
+    <p>Телефон: +380 (00) 000-00-00 · E-mail: <a href="mailto:dombrovych@gmail.com">dombrovych@gmail.com</a></p>
+    <p><a href="https://www.instagram.com/">Instagram</a> · <a href="https://www.facebook.com/">Facebook</a> · <a href="https://t.me/">Telegram</a> · <a href="https://www.ternopilcity.gov.ua/">Сайт міської ради</a></p>
+  </div>
+</footer>
+<button class="to-top" id="toTop" title="На початок">↑</button>
+</body>
+</html>
