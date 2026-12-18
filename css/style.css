@@ -1,0 +1,155 @@
+/* =========================================================
+   Зовнішня таблиця стилів сайту «Моє рідне місто — Тернопіль»
+   Автор: Домбрович Каміла. Правила, однакові для всіх сторінок.
+   Шрифти: Lora (заголовки), Montserrat (текст) — не більше трьох гарнітур.
+   ========================================================= */
+
+:root {
+  --blue: #1F4E79;      /* колір Тернопільського ставу */
+  --blue-dark: #102A43;
+  --gold: #C99A2E;      /* теплий акцент */
+  --paper: #FFFDF7;
+  --text: #1F2933;
+  --muted: #5B6770;
+}
+
+/* ---------- Фон (підкладинка) сторінки ---------- */
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--text);
+  background-color: #EEF3F8;
+  background-image: url(../images/bg.svg);
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
+
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+/* ---------- Шапка та меню ---------- */
+.site-header {
+  background: linear-gradient(120deg, var(--blue-dark), var(--blue));
+  color: #fff;
+  position: sticky; top: 0; z-index: 50;
+  box-shadow: 0 4px 16px rgba(16, 42, 67, .3);
+}
+.site-header .wrap { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; min-height: 70px; }
+.brand { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; }
+.brand b { display: block; font-family: 'Lora', Georgia, serif; font-size: 22px; line-height: 1.1; }
+.brand small { display: block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
+.brand-mark {
+  width: 44px; height: 44px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--gold); color: var(--blue-dark);
+  font-family: 'Lora', Georgia, serif; font-weight: 700; font-size: 24px;
+}
+.menu { margin-left: auto; }
+.menu ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px; margin: 0; padding: 0; }
+.menu a {
+  display: block; padding: 8px 14px; border-radius: 20px;
+  color: #fff; text-decoration: none; font-weight: 600; font-size: 14px;
+}
+.menu a:hover { background: rgba(255, 255, 255, .15); }
+.menu a.active { background: var(--gold); color: var(--blue-dark); }
+.informer {
+  font-variant-numeric: tabular-nums; font-weight: 700; font-size: 14px;
+  padding: 6px 12px; border: 1px solid rgba(255,255,255,.35); border-radius: 8px;
+}
+
+/* ---------- Заголовки ---------- */
+h1, h2, h3 { font-family: 'Lora', Georgia, serif; color: var(--blue-dark); line-height: 1.25; }
+.page-title {
+  font-size: 38px; margin: 34px 0 18px;
+  padding-bottom: 10px; border-bottom: 3px solid var(--gold);
+}
+h2 { font-size: 26px; margin-top: 0; }
+h3 { font-size: 20px; }
+
+/* ---------- Смислові блоки: границі, відступи, заливка ---------- */
+.card {
+  background: var(--paper);
+  border: 1px solid #DCE3EA;
+  border-top: 4px solid var(--blue);
+  border-radius: 12px;
+  padding: 24px 28px;
+  margin: 0 0 24px;
+  box-shadow: 0 6px 18px rgba(16, 42, 67, .08);
+}
+.lead { font-size: 18px; }
+.card a { color: var(--blue); font-weight: 600; }
+.year { color: var(--gold); font-weight: 700; margin: -6px 0 8px; }
+.hint { color: var(--muted); font-style: italic; }
+
+/* ---------- Зміст сторінки (внутрішні закладки) ---------- */
+.toc {
+  background: #fff; border: 1px dashed var(--blue); border-radius: 10px;
+  padding: 12px 18px; margin-bottom: 24px;
+}
+.toc ul { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 6px 0 0; padding: 0; list-style: none; }
+.toc a { color: var(--blue); font-weight: 600; }
+
+/* ---------- Нестандартні маркери списків ---------- */
+ul.fancy { list-style-image: url(../images/marker.svg); list-style-position: outside; padding-left: 28px; }
+ul.fancy li { margin: 6px 0; padding-left: 4px; }
+
+ol.steps, ol.years { list-style: none; counter-reset: step; padding-left: 0; }
+ol.steps li, ol.years li { counter-increment: step; position: relative; padding: 6px 0 6px 46px; margin: 4px 0; }
+ol.steps li::before, ol.years li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: 4px;
+  width: 32px; height: 32px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--blue); color: #fff; font-weight: 700; font-size: 14px;
+}
+ol.years li::before { background: var(--gold); color: var(--blue-dark); }
+
+/* ---------- Багатоколонковий текст, що перебудовується ---------- */
+.columns { column-width: 300px; column-gap: 36px; column-rule: 1px solid #DCE3EA; text-align: justify; }
+.columns h3 { break-after: avoid; margin-top: 0; }
+.columns p { margin-top: 0; }
+
+/* ---------- Зображення ---------- */
+figure { margin: 0; }
+figure img { width: 100%; display: block; border-radius: 10px; }
+figcaption { font-size: 13px; color: var(--muted); text-align: center; margin-top: 6px; font-style: italic; }
+
+/* ---------- Таблиці ---------- */
+table.data { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; }
+table.data caption {
+  caption-side: top; text-align: left; font-family: 'Lora', Georgia, serif;
+  font-weight: 700; font-size: 18px; color: var(--blue-dark); padding: 0 0 10px;
+}
+table.data th { background: var(--blue); color: #fff; text-align: left; padding: 10px 14px; }
+table.data td { padding: 10px 14px; border-bottom: 1px solid #E5EAF0; vertical-align: top; }
+table.data tbody tr:nth-child(even) { background: #F5F8FB; }
+table.data tbody tr:hover { background: #FFF4DA; }
+
+/* ---------- Кнопки та підвал ---------- */
+.btn {
+  font: inherit; font-weight: 700; cursor: pointer;
+  background: var(--blue); color: #fff; border: 0; border-radius: 22px; padding: 10px 22px;
+}
+.btn:hover { background: var(--blue-dark); }
+.btn.ghost { background: transparent; color: var(--blue); border: 2px solid var(--blue); }
+.back { text-align: right; }
+.back a { color: var(--blue); }
+.site-footer { background: var(--blue-dark); color: #DCE3EA; padding: 22px 0; margin-top: 30px; font-size: 14px; }
+.site-footer a { color: #FFD77A; }
+.site-footer p { margin: 4px 0; }
+.to-top {
+  position: fixed; right: 20px; bottom: 20px; z-index: 60;
+  width: 46px; height: 46px; border-radius: 50%; border: 0; cursor: pointer;
+  background: var(--gold); color: var(--blue-dark); font-size: 22px; font-weight: 700;
+  box-shadow: 0 6px 16px rgba(0,0,0,.25); display: none;
+}
+.dyk p { font-size: 18px; min-height: 2.4em; }
+.age b { color: var(--gold); font-size: 1.3em; }
+
+@media (max-width: 700px) {
+  .page-title { font-size: 28px; }
+  .card { padding: 18px; }
+  .menu { margin-left: 0; }
+}
